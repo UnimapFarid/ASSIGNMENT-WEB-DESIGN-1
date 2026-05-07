@@ -1,0 +1,230 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #4a1a4a; /* Dark Purple for text */
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+nav {
+    background: #2d0a31; /* Deep Purple */
+    color: #fff;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #ff8c00; /* Orange Accent */
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffa500; /* Orange Hover */
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff8c00; /* Orange Dot */
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(45, 10, 49, 0.85), rgba(255, 140, 0, 0.3)), 
+                url('https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin: 10px 0;
+    color: #fff;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero h5 {
+    color: #ff8c00; /* Orange Subheading */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff8c00; /* Vibrant Orange */
+    color: #fff;
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 50px; /* Rounded pill style */
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+}
+
+.btn:hover {
+    background: #e67e00;
+    transform: translateY(-2px);
+}
+
+/* Sections */
+.section {
+    padding: 100px 0;
+}
+
+.bg-light {
+    background: #fff5eb; /* Very light orange/cream tint */
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: #2d0a31;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    background: #ff8c00;
+    height: 4px;
+    width: 60px;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Profile Image Styling (Added) */
+.profile-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Makes it a circle */
+    border: 5px solid #ff8c00; /* Orange Frame */
+    box-shadow: 0 10px 25px rgba(45, 10, 49, 0.2);
+    margin-bottom: 20px;
+}
+
+/* Grid & Cards */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    border-bottom: 5px solid #6a1b9a; /* Purple Bottom Border */
+    box-shadow: 0 10px 20px rgba(45, 10, 49, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #ff8c00;
+    margin-bottom: 15px;
+}
+
+.role-box {
+    background: #fff;
+    padding: 50px;
+    border-radius: 20px;
+    border-left: 8px solid #ff8c00; /* Bold Orange Accent */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.role-box h3 {
+    color: #6a1b9a; /* Purple headings inside box */
+}
+
+hr {
+    margin: 30px 0;
+    border: 0;
+    border-top: 2px dashed #ffe0b2;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #2d0a31;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    nav .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-img {
+        width: 180px;
+        height: 180px;
+    }
+}
